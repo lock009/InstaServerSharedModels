@@ -9,15 +9,15 @@ import Foundation
 
 
 public struct SignupRequestDTO: Codable {
-    let name: String
+    let firstName: String
+    let lastName: String
     let email: String
     let password: String
-    let confirmPassword: String
     
-    public init(name: String, email: String, password: String, confirmPassword: String) {
-        self.name = name
+    public init(firstName: String, lastName: String, email: String, password: String) {
+        self.firstName = firstName
+        self.lastName = lastName
         self.email = email
         self.password = password
-        self.confirmPassword = confirmPassword
     }
 }
